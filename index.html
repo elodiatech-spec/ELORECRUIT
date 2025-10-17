@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Assistante Médicale en Cabinet de Médecine Générale : Profil et Fiche de Poste</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 40px;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+        
+        .chart-container {
+            position: relative;
+            margin: 3em auto;
+            max-width: 700px;
+            min-height: 200px;
+            max-height: 400px;
+            width: 100%;
+            height: auto;
+            overflow: visible;
+        }
+        
+        img {
+            display: block;
+            overflow: hidden;
+            max-width: 100%;
+            max-height: 280px;
+            margin: 1em auto;
+            border-radius: 8px;
+        }
+        
+        .logo {
+            max-width: 200px;
+            max-height: 80px;
+            margin: 0 auto 20px;
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-top: 24px;
+            margin-bottom: 20px;
+        }
+        
+        h5 {
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #fdfdfd;
+            margin: 0 24px 0 24px;
+            padding: 0;
+            font-size: 16px;
+            max-width: None;
+        }
+        
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #005a9c;
+            margin-bottom: 30px;
+        }
+        
+        header h1 {
+            font-size: 2.8em;
+            color: #003b64;
+            margin: 0;
+            font-weight: 600;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            color: #555;
+            margin-top: 10px;
+        }
+        
+        h2 {
+            font-size: 22px;
+            color: #005a9c;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        
+        h3 {
+            font-size: 20px;
+            color: #007bff;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+        
+        h4 {
+            font-size: 18px;
+            color: #333;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        p, li {
+            font-size: 1.1em;
+            text-align: justify;
+        }
+        
+        ul {
+            list-style-type: disc;
+            padding-left: 40px;
+        }
+        
+        ul li {
+            margin-bottom: 10px;
+        }
+        
+        .section-intro {
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border-left: 5px solid #007bff;
+        }
+        
+        .highlight {
+            background-color: #fffbe6;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ffe58f;
+            margin: 20px 0;
+        }
+        
+        .recommendations {
+            background-color: #fff0f0;
+            padding: 20px;
+            border-left: 5px solid #d9534f;
+            border-radius: 5px;
+        }
+        
+        .recommendations ul li {
+            color: #a94442;
+        }
+        
+        .conclusion {
+            text-align: center;
+            font-style: italic;
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #e9ecef;
+            border-radius: 5px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+            font-weight: 600;
+        }
+        
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        @media only screen and (max-width: 1024px) {
+            .container {
+                margin: 16px 15px 30px;
+                padding: 20px 25px;
+            }
+        }
+        
+        @media only screen and (max-width: 768px) {
+            body {
+                padding: 0;
+                margin: 0;
+                font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+                font-size: 15px;
+                line-height: 1.5;
+            }
+
+            .container {
+                padding: 0;
+                margin: 16px 20px 30px;
+                box-shadow: none;
+            }
+
+            h1,
+            h2,
+            h3,
+            h4 {
+                font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+            }
+
+            h1 {
+                font-size: 1.87em;
+                line-height: 1.6;
+                margin-bottom: 0.5em;
+                text-align: center;
+            }
+
+            h2 {
+                font-size: 1.6em;
+                font-weight: 600;
+                margin-top: 1.3em;
+                margin-bottom: 0.8em;
+                border-bottom: 1px solid #eee;
+                padding-bottom: 0.5em;
+            }
+
+            h3 {
+                font-size: 1.2em;
+                font-weight: 600;
+                margin-top: 1em;
+                margin-bottom: 0.6em;
+            }
+
+            h4 {
+                font-size: 1.1em;
+                font-weight: 500;
+                margin-top: 1em;
+                margin-bottom: 0.5em;
+                font-style: normal;
+            }
+
+            h5 {
+                font-size: 1em;
+                font-weight: 500;
+                margin-bottom: 1.2em;
+            }
+
+            p {
+                font-size: 1em;
+                line-height: 1.8;
+                font-weight: 400;
+                margin-top: 0.8em;
+                margin-bottom: 0.8em;
+            }
+        }
+        
+        @media only screen and (max-width: 480px) {
+            body {
+                margin: 0 10px;
+                font-size: 14px;
+            }
+            
+            .container {
+                margin: 10px 5px 20px;
+                padding: 15px;
+            }
+            
+            header h1 {
+                font-size: 1.5em;
+            }
+            
+            h2 {
+                font-size: 1.3em;
+            }
+            
+            h3 {
+                font-size: 1.1em;
+            }
+        }
+        
+    </style>
+</head>
+<body class="bg-gray-50">
+<div class="container">
+    <header>
+        <img src="https://elodiatech.com/wp-content/uploads/2023/11/elodia-tech-LOGO-B.png" alt="Elodia Tech Logo" class="logo">
+        <h1>Assistante Médicale en Cabinet de Médecine Générale : Profil et Fiche de Poste</h1>
+        <p>Document de référence pour le recrutement et l'intégration au sein d'un cabinet spécialisé en medecine générale.</p>
+        <p>Date de mise à jour : 2025-10-10</p>
+    </header>
+    
+    <section id="introduction">
+        <h2>Introduction : Un Rôle Administratif au Cœur du Parcours Patient</h2>
+        <div class="section-intro">
+            <p>
+                L'assistant(e) médical(e) est le pilier organisationnel d'un cabinet de médecine générale. En tant que premier point de contact, il/elle assure une gestion administrative rigoureuse, essentielle à la fluidité du parcours de soins. L'objectif principal est d'optimiser le fonctionnement du cabinet en gérant l'ensemble des tâches administratives, de l'accueil à la facturation, tout en assurant des missions de support clinique ciblées.
+            </p>
+            <p>
+                La qualité de son travail a un impact direct sur l'efficacité du médecin, la satisfaction des patients et la performance globale du cabinet. Ce profil, à forte dominante administrative, est crucial pour permettre au praticien de se consacrer pleinement à son cœur de métier : le soin.
+            </p>
+        </div>
+        <div class="image-container">
+            <img alt="Assistante médicale organisant le cabinet" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop" title="Organisation et e-santé au cabinet médical"/>
+        </div>
+    </section>
+    
+    <section id="profil-de-poste">
+        <h2>Partie 1 : Profil de Poste – Le/La Candidat(e) Idéal(e)</h2>
+        
+        <div id="section-objectifs">
+            <h3>Objectifs Clés du Poste</h3>
+            <p>Le/la titulaire du poste sera le garant de l'efficacité administrative et contribuera activement aux objectifs suivants :</p>
+            <ul>
+                <li><strong>Excellence administrative :</strong> Assurer une gestion impeccable des dossiers, de la facturation et de l'agenda.</li>
+                <li><strong>Fluidification des parcours :</strong> Optimiser les flux de patients et les plannings pour réduire les temps d'attente et améliorer l'expérience patient.</li>
+                <li><strong>Support clinique ciblé :</strong> Réaliser des tâches médicales préparatoires (prise de constantes) pour optimiser le temps de consultation.</li>
+                <li><strong>Orientation et prévention :</strong> Guider les patients dans le parcours de soins, les informer sur les dispositifs de prévention et vérifier leur éligibilité.</li>
+                <li><strong>Maîtrise de la e-santé :</strong> Intégrer et gérer les outils numériques (téléconsultation, messagerie sécurisée) dans l'organisation du cabinet.</li>
+                <li><strong>Amélioration continue :</strong> Contribuer à l'optimisation des processus administratifs et organisationnels du cabinet.</li>
+            </ul>
+        </div>
+        
+        <div id="section-qualifications">
+            <h3>Qualifications Requises</h3>
+            <h4>Formation et Diplômes</h4>
+            <p>Les profils avec une forte appétence pour les tâches administratives sont particulièrement recherchés. Une expérience au contact des patients est indispensable.</p>
+            <ul>
+                <li><strong>Titre professionnel de Secrétaire Assistant Médico-Social (SAMS)</strong></li>
+                <li><strong>Baccalauréat "Pro Gestion et Administration"</strong></li>
+                <li><strong>Baccalauréat "Sciences et Technologies de la Santé et du Social" (ST2S)</strong></li>
+                <li><strong>Certificat de Qualification Professionnelle (CQP) d'Assistant Médical</strong></li>
+                <li><strong>Diplôme d'État d'Aide-Soignant (DEAS)</strong> ou <strong>d'Infirmier (DEI)</strong> avec un projet de réorientation vers des fonctions administratives.</li>
+            </ul>
+            <div class="highlight">
+                <p><strong>Note importante sur la formation :</strong> Pour les candidats non titulaires du CQP d'Assistant Médical, une inscription à cette formation qualifiante est obligatoire et devra être validée dans les 3 ans suivant l'embauche. Le financement de ce poste est conditionné par cet engagement de formation, permettant de bénéficier de l'aide à l'emploi versée par l'Assurance Maladie.</p>
+            </div>
+            <h4>Expérience Professionnelle</h4>
+            <ul>
+                <li>Une expérience préalable en secrétariat médical ou dans un poste administratif au sein d'une structure de santé est impérative.</li>
+                <li><strong>Fortement appréciée :</strong> Une expérience en facturation médicale (et/ou le traitement des rejets FSE) et une bonne connaissance de la e-santé.</li>
+            </ul>
+        </div>
+        
+        <div id="section-savoir-faire">
+            <h3>Savoir-Faire (Compétences Techniques)</h3>
+            <p>Le/la candidat(e) devra démontrer une maîtrise des compétences suivantes :</p>
+            <ul>
+                <li><strong>Gestion administrative et facturation :</strong> Maîtrise des logiciels médicaux, de la facturation (actes, télétransmission, gestion des rejets) et des outils bureautiques.</li>
+                <li><strong>Organisation et planification :</strong> Excellente capacité à gérer un agenda complexe, à optimiser les rendez-vous et à planifier les activités (téléconsultation, réunions).</li>
+                <li><strong>E-santé :</strong> Maîtrise des plateformes de e-santé (Mon Espace Santé, messageries sécurisées) et des outils de télémédecine.</li>
+                <li><strong>Orientation et prévention :</strong> Connaissance des parcours de soins et des dispositifs de prévention pour informer et orienter les patients efficacement.</li>
+                <li><strong>Prise de constantes vitales :</strong> Capacité à prendre et enregistrer rigoureusement les constantes de base (tension, poids, taille, saturation...).</li>
+                <li><strong>Communication :</strong> Excellentes capacités rédactionnelles et aisance dans la communication téléphonique et physique.</li>
+            </ul>
+        </div>
+        
+        <div id="section-savoir-etre">
+            <h3>Qualités Personnelles (Savoir-Être)</h3>
+            <p>Les qualités humaines sont fondamentales pour ce poste :</p>
+            <ul>
+                <li><strong>Sens de l'organisation et rigueur :</strong> Une méthode de travail précise et une grande rigueur sont indispensables.</li>
+                <li><strong>Autonomie et proactivité :</strong> Être capable de prendre des initiatives dans son champ de compétences pour améliorer l'organisation.</li>
+                <li><strong>Gestion du stress et des priorités :</strong> Savoir hiérarchiser les tâches et garder son calme face aux imprévus.</li>
+                <li><strong>Discrétion et respect du secret médical :</strong> Un engagement absolu à la confidentialité est requis.</li>
+                <li><strong>Excellent relationnel :</strong> Avoir de grandes qualités humaines, un sens de l'écoute et de l'empathie.</li>
+            </ul>
+        </div>
+    </section>
+    
+    <section id="fiche-de-poste">
+        <h2>Partie 2 : Fiche de Poste – Les Missions au Quotidien</h2>
+        <h3>Conditions et Statut</h3>
+        <table>
+            <tbody>
+                <tr>
+                    <th>Lieu de travail</th>
+                    <td>[Adresse du Site]</td>
+                    <th>Durée hebdomadaire</th>
+                    <td>[À compléter]</td>
+                </tr>
+                <tr>
+                    <th>Type de contrat</th>
+                    <td>CDD puis/ou CDI</td>
+                    <th>Statut et réglementation</th>
+                    <td>Non cadre / Code du travail / Convention Collective Nationale du Personnel des cabinets médicaux (IDCC 1147)</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>Description Détaillée des Missions</h3>
+        
+        <h4>1. Missions Administratives et de Gestion (Cœur de métier)</h4>
+        <ul>
+            <li><strong>Accueil et gestion des flux :</strong> Assurer un accueil physique et téléphonique professionnel. Organiser et réguler le flux des patients pour optimiser les temps d'attente.</li>
+            <li><strong>Gestion de l'agenda :</strong> Gérer et optimiser de manière proactive l'agenda du médecin (rendez-vous physiques, téléconsultations, visites à domicile). Gérer les urgences et les créneaux non programmés.</li>
+            <li><strong>Gestion des dossiers patients :</strong> Créer, mettre à jour, classer et archiver les dossiers administratifs et médicaux en conformité avec la réglementation.</li>
+            <li><strong>Facturation et Tiers Payant :</strong> Maîtriser la cotation des actes (NGAP/CCAM), assurer la facturation, la télétransmission (FSE), le suivi des retours (RSP) et le traitement rigoureux des rejets et impayés, y compris les relances.</li>
+            <li><strong>Gestion des documents et communication :</strong> Gérer le courrier, préparer les documents administratifs (certificats, arrêts de travail), et assurer la communication sécurisée (MS Santé, Apicrypt).</li>
+            <li><strong>Relations avec les administrations :</strong> Être l'interlocuteur privilégié de l'Assurance Maladie (CPAM), des mutuelles et autres organismes de santé.</li>
+             <li><strong>Veille réglementaire :</strong> Se tenir informé(e) des évolutions des nomenclatures et des conventions médicales pour garantir une facturation conforme.</li>
+        </ul>
+        
+        <h4>2. Missions de Support Clinique et d'Orientation</h4>
+        <ul>
+            <li><strong>Préparation à la consultation :</strong> Accueillir le patient en salle de soins, prendre ses constantes vitales (tension, poids, taille, saturation...) et les consigner dans le dossier médical.</li>
+            <li><strong>Prévention et information :</strong> Informer les patients sur les dispositifs de prévention (dépistages, vaccination), vérifier leur éligibilité et leur remettre la documentation nécessaire.</li>
+            <li><strong>Coordination des soins :</strong> Sur instruction du médecin, assurer la coordination avec d'autres professionnels de santé (prise de rendez-vous chez un spécialiste, organisation d'une hospitalisation).</li>
+            <li><strong>Gestion e-santé :</strong> Aider les patients à l'utilisation de leur espace "Mon Espace Santé" et assurer le suivi des informations qui y transitent.</li>
+        </ul>
+
+        <h4>3. Missions d'Organisation et de Logistique</h4>
+        <ul>
+            <li><strong>Gestion des stocks et des commandes :</strong> Suivre les niveaux de stock des consommables et des fournitures de bureau, puis passer les commandes.</li>
+            <li><strong>Maintenance et logistique :</strong> Être le contact principal pour les prestataires techniques (informatique, matériel) et planifier les interventions.</li>
+            <li><strong>Gestion de l'environnement de travail :</strong> Veiller à la propreté et au bon ordre du cabinet, y compris la salle d'attente.</li>
+            <li><strong>Gestion des déchets :</strong> Superviser la procédure de tri et de collecte des Déchets d'Activités de Soins à Risques Infectieux (DASRI).</li>
+        </ul>
+    </section>
+    
+    <section id="recommandations-et-conclusion">
+        <h2>Partie 3 : Cadre de Travail et Recommandations</h2>
+        <div class="recommendations">
+            <h3 id="section-4-1">Recommandations Essentielles et Impératives</h3>
+            <p>Le poste d'assistant(e) médical(e) est soumis à des règles déontologiques et légales strictes. Le respect absolu des points suivants est non négociable :</p>
+            <ul>
+                <li><strong>Respecter scrupuleusement le secret médical :</strong> Aucune information concernant un patient ne doit être divulguée à un tiers non autorisé, sous quelque forme que ce soit.</li>
+                <li><strong>Appliquer rigoureusement les règles du RGPD :</strong> Assurer la protection des données personnelles et de santé des patients et obtenir leur consentement explicite lorsque nécessaire.</li>
+                <li><strong>Utiliser exclusivement la messagerie sécurisée de santé</strong> pour tout transfert d'informations à caractère médical et/ou confidentiel.</li>
+                <li><strong>Ne prendre aucune décision d'ordre médical :</strong> L'assistant(e) médical(e) ne pose pas de diagnostic, ne prescrit pas et ne modifie pas de traitement. Toute décision médicale relève de la compétence exclusive du médecin.</li>
+                <li><strong>Agir toujours sous la responsabilité et la supervision du médecin :</strong> Les actes techniques ne peuvent être réalisés qu'en présence du médecin et sur sa délégation directe.</li>
+            </ul>
+        </div>
+        
+        <div class="conclusion">
+            <p>
+                L'efficacité du binôme médecin / assistant(e) médical(e) repose sur une collaboration fluide où les compétences administratives sont aussi valorisées que le soutien clinique.
+            </p>
+            <p>
+                Ce profil de poste, centré sur l'excellence administrative et organisationnelle, est conçu pour un(e) candidat(e) souhaitant jouer un rôle stratégique dans la performance d'un cabinet médical moderne, tout en contribuant directement à la qualité de la prise en charge des patients.
+            </p>
+        </div>
+    </section>
+</div>
+</body>
+</html>
+
